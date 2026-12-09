@@ -25,7 +25,7 @@ spec:
     fullnameOverride: plataforma-clima-staging
     image:
       repository: ghcr.io/prefeitura-rio/plataforma-clima
-      tag: staging-2 # {"$imagepolicy": "plataforma-clima-frontend:plataforma-clima-staging:tag"}
+      tag: staging-4 # {"$imagepolicy": "plataforma-clima-frontend:plataforma-clima-staging:tag"}
       pullPolicy: IfNotPresent
     service:
       port: 80
